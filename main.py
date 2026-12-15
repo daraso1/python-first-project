@@ -1,8 +1,3 @@
-
-Daniel Rafael Souza Silva <danielrafaelsouzasilva@gmail.com>
-00:19 (há 0 minuto)
-para mim
-
 # My first Python project
 # By Daniel Rafael
 
